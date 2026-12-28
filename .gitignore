@@ -1,0 +1,51 @@
+# Virtual environment
+venv/
+.venv/
+
+# Raw datasets and archives
+datasets/CWRU/raw/
+datasets/PU/raw/
+datasets/PU/archives/
+datasets/UORED/raw/
+datasets/processed/
+
+# Reference papers
+Reference Papers/
+
+# Generated artifacts
+artifacts/
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE and macOS
+.vscode/
+.idea/
+.DS_Store
